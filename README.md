@@ -10,7 +10,7 @@
 
 ### 🧐 More about me:
 
-- 😎 &nbsp; I'm 22 years old
+- 😎 &nbsp; I'm 23 years old
 - 📚 &nbsp; Currently studying Software Engineering
 - 👨🏻‍💻 &nbsp; Most of my projects are available on [Github](https://github.com/josuejuca?tab=repositories)
 - 💬 &nbsp; Ask me anything related to technology, I'll be happy to help
